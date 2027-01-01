@@ -32,7 +32,7 @@ The supplied screenshot shows the browser at `/administrator-panel`, the PortSwi
 
 ### Screenshot
 
-![PortSwigger lab solved confirmation](unprotected-admin-solved.png)
+![PortSwigger lab solved confirmation](Screenshot%202027-01-01%20132739.png)
 
 ## Root cause
 
