@@ -30,11 +30,9 @@ Request the file by appending `/robots.txt` to the lab's base URL and inspect it
 
 The supplied screenshot shows the browser at `/administrator-panel`, the PortSwigger **“Congratulations, you solved the lab!”** banner, and the message **“User deleted successfully!”** The remaining user list shows `wiener`.
 
-Screenshot file to be added alongside this report:
+### Screenshot
 
-```text
-Access-Control/unprotected-admin-solved.png
-```
+![PortSwigger lab solved confirmation](unprotected-admin-solved.png)
 
 ## Root cause
 
