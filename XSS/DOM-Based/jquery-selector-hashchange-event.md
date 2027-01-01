@@ -54,3 +54,7 @@ DOM XSS often requires understanding the complete source-to-sink flow. The ifram
 - [PortSwigger: DOM-based XSS](https://portswigger.net/web-security/cross-site-scripting/dom-based)
 
 > Training-lab documentation. Test only in the authorized PortSwigger lab environment.
+
+## Evidence availability
+
+This is a retrospective write-up for a lab completed earlier. The original screenshot and HTTP request/response capture were not retained. The solution flow is documented for learning purposes; no original evidence is claimed or reproduced.
