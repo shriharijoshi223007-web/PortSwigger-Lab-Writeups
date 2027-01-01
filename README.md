@@ -19,6 +19,9 @@ Hands-on web security research, lab solutions, exploitation notes, and remediati
 - [Query database version: Oracle](SQL-Injection/querying-database-version-oracle.md)
 - [List database contents: non-Oracle](SQL-Injection/listing-database-contents-non-oracle.md)
 
+### Access Control
+- [Unprotected admin functionality with unpredictable URL](Access-Control/unprotected-admin-functionality-unpredictable-url.md)
+
 ### Authentication
 - [2FA simple bypass](Authentication/2fa-simple-bypass.md)
 
