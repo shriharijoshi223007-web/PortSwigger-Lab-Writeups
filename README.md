@@ -2,6 +2,26 @@
 
 Hands-on web security research, lab solutions, exploitation notes, and remediation guidance.
 
+## Completed lab write-ups
+
+### Path Traversal
+- [File path traversal, simple case](Path-Traversal/file-path-traversal-simple-case.md)
+
+### Cross-Site Scripting (XSS)
+- [DOM XSS: jQuery href attribute sink](XSS/DOM-Based/jquery-href-attribute-sink.md)
+- [DOM XSS: jQuery selector sink with hashchange](XSS/DOM-Based/jquery-selector-hashchange-event.md)
+- [Reflected XSS: HTML context with nothing encoded](XSS/Reflected/reflected-xss-html-context-nothing-encoded.md)
+
+### SQL Injection
+- [Login bypass](SQL-Injection/login-bypass.md)
+- [Retrieve hidden data](SQL-Injection/retrieve-hidden-data.md)
+- [Query database version: MySQL and Microsoft SQL Server](SQL-Injection/querying-database-version-mysql-microsoft.md)
+- [Query database version: Oracle](SQL-Injection/querying-database-version-oracle.md)
+- [List database contents: non-Oracle](SQL-Injection/listing-database-contents-non-oracle.md)
+
+### Authentication
+- [2FA simple bypass](Authentication/2fa-simple-bypass.md)
+
 ## Vulnerability categories
 
 | Category | Coverage |
