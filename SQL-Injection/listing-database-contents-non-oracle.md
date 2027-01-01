@@ -84,3 +84,7 @@ Database enumeration is a staged process: identify the query shape, enumerate ta
 - [PortSwigger: Examining the database](https://portswigger.net/web-security/sql-injection/examining-the-database)
 
 > Training-lab documentation. Use these techniques only in the authorized PortSwigger lab environment. Do not publish real credentials or session tokens.
+
+## Evidence availability
+
+This is a retrospective write-up for a lab completed earlier. The original screenshot and HTTP request/response capture were not retained. The solution flow is documented for learning purposes; no original evidence is claimed or reproduced.
