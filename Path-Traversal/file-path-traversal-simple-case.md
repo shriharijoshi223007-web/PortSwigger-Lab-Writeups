@@ -33,6 +33,10 @@ GET /image?filename=../../../etc/passwd HTTP/2
 Host: <your-lab-host>
 ```
 
+## Evidence screenshot
+
+![PortSwigger lab solved confirmation](Screenshot%202027-01-01%20113330.png)
+
 ## Evidence and interpretation
 
 The response returned content beginning with standard `/etc/passwd` account records, including system accounts such as `root` and `www-data`.
