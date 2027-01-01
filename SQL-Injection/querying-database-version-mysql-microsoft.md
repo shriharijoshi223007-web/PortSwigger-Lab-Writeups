@@ -64,3 +64,7 @@ UNION-based SQL injection requires matching the original query's column count an
 - [PortSwigger: Examining the database](https://portswigger.net/web-security/sql-injection/examining-the-database)
 
 > Training-lab documentation. Test only in the authorized PortSwigger lab environment.
+
+## Evidence availability
+
+This is a retrospective write-up for a lab completed earlier. The original screenshot and HTTP request/response capture were not retained. The solution flow is documented for learning purposes; no original evidence is claimed or reproduced.
