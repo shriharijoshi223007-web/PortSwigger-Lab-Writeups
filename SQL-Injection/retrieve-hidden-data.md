@@ -68,3 +68,7 @@ A filter is not an authorization boundary. Server-side access rules must remain 
 - [PortSwigger: SQL injection](https://portswigger.net/web-security/sql-injection)
 
 > Training-lab documentation. Test only in the authorized PortSwigger lab environment.
+
+## Evidence availability
+
+This is a retrospective write-up for a lab completed earlier. The original screenshot and HTTP request/response capture were not retained. The solution flow is documented for learning purposes; no original evidence is claimed or reproduced.
