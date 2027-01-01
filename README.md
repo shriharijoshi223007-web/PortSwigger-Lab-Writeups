@@ -49,3 +49,7 @@ Each write-up aims to document:
 ## Disclaimer
 
 These reports document authorized practice in PortSwigger Web Security Academy. Test only systems you own or are explicitly authorized to assess. Remove session cookies, credentials, tokens, and other secrets from all published evidence.
+
+## Documentation status
+
+The nine lab write-ups added in this retrospective batch document labs completed earlier. Original screenshots and HTTP request/response captures were not retained, so these pages describe the techniques and solution flow but do not claim to provide original evidence. Future write-ups will include screenshots and sanitized request/response evidence where available.
