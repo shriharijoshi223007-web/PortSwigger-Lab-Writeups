@@ -20,6 +20,7 @@ Hands-on web security research, lab solutions, exploitation notes, and remediati
 - [List database contents: non-Oracle](SQL-Injection/listing-database-contents-non-oracle.md)
 
 ### Access Control
+- [User role can be modified in user profile](Access-Control/user-role-can-be-modified-in-user-profile.md)
 - [Unprotected admin functionality](Access-Control/unprotected-admin-functionality.md)
 - [Unprotected admin functionality with unpredictable URL](Access-Control/unprotected-admin-functionality-unpredictable-url.md)
 
