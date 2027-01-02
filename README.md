@@ -19,6 +19,7 @@ Hands-on web security research, lab solutions, exploitation notes, and remediati
 - [Query database version: Oracle](SQL-Injection/querying-database-version-oracle.md)
 - [List database contents: non-Oracle](SQL-Injection/listing-database-contents-non-oracle.md)
 - [Blind SQL injection with time delays](SQL-Injection/blind-sql-injection-time-delays.md)
+- [UNION attack: determine number of columns](SQL-Injection/union-attack-determine-number-of-columns.md)
 
 ### Access Control
 - [User role can be modified in user profile](Access-Control/user-role-can-be-modified-in-user-profile.md)
